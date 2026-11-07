@@ -15,6 +15,7 @@ public class main {
 
         try {
             // READ: usuário do seed (02_seed.sql)
+            //precisa mudar depois para pegar o email do usuario | temp
             app_user user = userDao.findByEmail("flavio@email.com").orElseThrow(() -> new IllegalStateException("Usuário do seed não encontrado"));
             System.out.println("Usuário: " + user + " | hora = R$ " + user.hourlyRate());
 
