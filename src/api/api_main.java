@@ -360,8 +360,7 @@ public class api_main {
         return valor.trim();
     }
 
-    // Aceita "2026-11-28" (vira 00:00) ou "2026-11-28T09:30:00". Descarta frações de segundo. 
-
+    // Aceita "2026-11-28" (vira 00:00) ou "2026-11-28T09:30:00". Descarta frações de segundo.
     private static LocalDateTime lerDataHora(String valor, String campo) {
         try {
             String texto = valor.trim();
